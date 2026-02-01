@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "headercheck"
+version = "1.0.0"
+description = "Pure Python CLI tool for analyzing HTTP security headers"
+readme = "README.md"
+requires-python = ">=3.7"
+license = {text = "MIT"}
+authors = [
+    {name = "Kris Kimmerle", email = "kris@kimmerle.com"}
+]
+keywords = ["security", "http", "headers", "cli", "security-headers", "hsts", "csp"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/kriskimmerle/headercheck"
+Repository = "https://github.com/kriskimmerle/headercheck"
+Issues = "https://github.com/kriskimmerle/headercheck/issues"
+
+[project.scripts]
+headercheck = "headercheck:main"
+
+[tool.setuptools]
+py-modules = ["headercheck"]
